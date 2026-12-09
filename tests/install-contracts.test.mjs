@@ -76,19 +76,19 @@ test('README keeps public project and author information', () => {
   const readme = read('README.md');
 
   for (const heading of [
-    '## Why ADHDMode',
+    '## Overview',
     '## Key features',
     '## Supported agents',
     '## Installation',
     '## Safety and scope',
-    '## Author',
+    '## About',
   ]) {
     assert.match(readme, new RegExp(heading.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   }
 
-  assert.match(readme, /Sudarshan Kishor Chaudhari/);
+  assert.match(readme, /Sudarshan Chaudhari/);
   assert.match(readme, /https:\/\/github\.com\/SUDARSHANCHAUDHARI/);
-  assert.match(readme, /Creator and maintainer of ADHDMode/);
+  assert.match(readme, /SudarshanTechLabs/);
 });
 
 test('canonical skill can be copied into supported project skill locations', () => {
