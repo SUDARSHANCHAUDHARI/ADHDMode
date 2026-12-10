@@ -86,7 +86,7 @@ test('README keeps public project and author information', () => {
     assert.match(readme, new RegExp(heading.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   }
 
-  assert.match(readme, /Sudarshan Chaudhari/);
+  assert.match(readme, /Sudarshan (Kishor )?Chaudhari/);
   assert.match(readme, /https:\/\/github\.com\/SUDARSHANCHAUDHARI/);
   assert.match(readme, /SudarshanTechLabs/);
 });
